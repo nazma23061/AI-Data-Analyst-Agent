@@ -133,3 +133,7 @@ Computer Science Undergraduate | Aspiring Data Scientist
 ---
 
 *AI-generated insights may require human verification before making decisions.*
+## 📸 Application Screenshots
+
+### Dashboard
+![AI Data Analyst Agent Dashboard](screenshots/image.png)
